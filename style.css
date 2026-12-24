@@ -20,6 +20,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
@@ -27,7 +28,7 @@ body {
   background: radial-gradient(circle at top right, #182745 0%, var(--bg) 55%);
   color: var(--text);
   line-height: 1.6;
-  overflow-x: hidden;
+  overflow-x: clip;
   min-height: 100vh;
 }
 
@@ -519,16 +520,18 @@ code {
   display: none !important;
 }
 
-/* Responsive */
+/* Responsive — Tablet & Phone */
 @media (max-width: 860px) {
   .hero {
     grid-template-columns: 1fr;
     text-align: center;
-    padding-top: 26px;
+    gap: 32px;
+    padding: 20px 0 44px;
   }
 
   .subtitle {
     margin-inline: auto;
+    font-size: 1rem;
   }
 
   .cta-row,
@@ -536,15 +539,180 @@ code {
     justify-content: center;
   }
 
-  .grid-3 {
-    grid-template-columns: 1fr;
-  }
-
+  .grid-3,
   .grid-2 {
     grid-template-columns: 1fr;
   }
 
   .nav-links a:not(.btn-nav) {
     display: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .container {
+    width: 92%;
+  }
+
+  .navbar {
+    padding: 16px 0 12px;
+    gap: 10px;
+  }
+
+  .brand {
+    font-size: 1rem;
+    gap: 9px;
+  }
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .btn-nav {
+    padding: 8px 13px;
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+
+  .pill {
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: clamp(1.85rem, 8.2vw, 2.35rem);
+    margin-bottom: 14px;
+  }
+
+  .subtitle {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin-bottom: 22px;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 20px;
+    font-size: 0.98rem;
+  }
+
+  .meta-chips {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+    font-size: 0.82rem;
+  }
+
+  .meta-chips span {
+    text-align: center;
+    padding: 8px 6px;
+  }
+
+  .phone-mock {
+    width: min(260px, 82vw);
+    padding: 10px;
+    border-radius: 30px;
+  }
+
+  .phone-screen {
+    height: 380px;
+    border-radius: 22px;
+  }
+
+  .hud-score {
+    font-size: 2.1rem;
+    top: 18px;
+  }
+
+  .bird {
+    width: 60px;
+    top: 142px;
+    left: 34px;
+  }
+
+  .p1.pipe-top {
+    height: 106px;
+    left: 128px;
+  }
+
+  .p1.pipe-bottom {
+    height: 136px;
+    left: 128px;
+  }
+
+  .p2.pipe-top,
+  .p2.pipe-bottom {
+    display: none;
+  }
+
+  .coin {
+    top: 140px;
+    left: 141px;
+  }
+
+  .section {
+    padding: 36px 0;
+  }
+
+  .section h2 {
+    font-size: 1.55rem;
+    margin-bottom: 18px;
+    text-align: center;
+  }
+
+  .card {
+    padding: 18px;
+    border-radius: 15px;
+  }
+
+  .step {
+    padding: 16px;
+    gap: 14px;
+    border-radius: 15px;
+  }
+
+  .step-num {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+  }
+
+  .footer {
+    padding: 26px 0 36px;
+    font-size: 0.88rem;
+  }
+
+  .orb-1 {
+    width: 260px;
+    height: 260px;
+    top: -80px;
+    right: -80px;
+  }
+
+  .orb-2 {
+    width: 220px;
+    height: 220px;
+    left: -80px;
+  }
+
+  .toast {
+    width: 90%;
+    text-align: center;
+    font-size: 0.9rem;
+    padding: 11px 16px;
   }
 }
